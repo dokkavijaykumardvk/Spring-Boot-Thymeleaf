@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+
+<meta charset="UTF-8">
+<title>Client Hub Dashboard</title>
+
+<link
+	href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+	rel="stylesheet">
+
+<link
+	href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+	rel="stylesheet">
+
+<style>
+body {
+	background: #f5f7fa;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+.card {
+	border-radius: 15px;
+}
+
+.navbar-brand {
+	font-weight: bold;
+	font-size: 24px;
+}
+
+.container {
+	flex: 1;
+}
+
+.footer {
+	background: #212529;
+	color: #00BFFF;
+	width: 100%;
+	overflow: hidden;
+	white-space: nowrap;
+	padding: 10px 0;
+	margin-top: 40px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+</style>
+
+</head>
+
+<body>
+
+	<!-- Navbar -->
+
+	<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+		<div class="container">
+
+			<a class="navbar-brand" href="#"> <i class="bi bi-people-fill"></i>
+				Client Hub
+			</a>
+
+			<div>
+
+				<a th:href="@{/clients}" class="btn btn-warning me-2"> <i
+					class="bi bi-card-list"></i> View Clients
+				</a> <a th:href="@{/logout}" class="btn btn-danger"> <i
+					class="bi bi-box-arrow-right"></i> Logout
+				</a>
+
+			</div>
+
+		</div>
+
+	</nav>
+
+	<!-- Dashboard -->
+
+	<div class="container mt-5">
+
+		<div class="card shadow">
+
+			<div class="card-body text-center">
+
+				<h2 class="text-primary">Welcome to Client Hub</h2>
+
+				<p class="text-muted">Client Hub – Connect, Manage, and Grow Your
+					Business.</p>
+
+				<div class="mt-4">
+
+					<a th:href="@{/clients/add}" class="btn btn-success btn-lg me-3">
+						<i class="bi bi-person-plus-fill"></i> Add Client
+					</a> <a th:href="@{/clients}" class="btn btn-primary btn-lg"> <i
+						class="bi bi-card-list"></i> View Clients
+					</a>
+
+				</div>
+
+			</div>
+
+		</div>
+
+	</div>
+
+	<!-- Auto Scrolling Footer -->
+
+	<footer class="footer">
+		<div class="scroll-text">🚀 Welcome to Client Hub | Spring Boot
+			| Spring Security | Thymeleaf | MySQL | Developed by Vijay Kumar</div>
+	</footer>
+
+</body>
+</html>
